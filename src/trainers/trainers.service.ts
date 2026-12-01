@@ -62,6 +62,12 @@ export class TrainersService {
     return { ...rest, user: { id: user.id, name: user.name } };
   }
 
+  async findByUser(userId: string) {
+    const profile = await this.repo.findOne({ where: { userId } });
+    if (!profile) throw new NotFoundException('Trainer profile not found');
+    return profile;
+  }
+
   async update(id: number, userId: string, dto: UpdateTrainerProfileDto) {
     const profile = await this.repo.findOne({ where: { id } });
     if (!profile) throw new NotFoundException('Trainer not found');

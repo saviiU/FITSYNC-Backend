@@ -26,6 +26,11 @@ export class TrainersController {
   findOne(@Param('id', ParseIntPipe) id: number) {
     return this.trainersService.findOne(id);
   }
+    // TEMP: until JWT auth is merged. Lets a trainer load their own profile before verification.
+  @Get('by-user/:userId')
+  findByUser(@Param('userId') userId: string) {
+    return this.trainersService.findByUser(userId);
+  }
 
   @Patch(':id')
   update(

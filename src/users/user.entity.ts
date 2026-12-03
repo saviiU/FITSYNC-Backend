@@ -1,7 +1,7 @@
 import { Column, CreateDateColumn, Entity, PrimaryGeneratedColumn } from 'typeorm';
 import { AccountStatus, Role } from '../common/enums';
 
-app.useGlobalPipes(new ValidationPipe({ whitelist: true, transform: true }));
+
 
 export enum VerificationStatus {
   PENDING = 'PENDING',

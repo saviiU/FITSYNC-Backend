@@ -8,6 +8,7 @@ import { AppService } from './app.service';
 import { UsersModule } from './users/users.module';
 import { SessionNotesModule } from './session-notes/session-notes.module';
 import { AdminModule } from './admin/admin.module';
+import { PaymentsModule } from './payments/payments.module';
 
 @Module({
   imports: [
@@ -31,6 +32,7 @@ import { AdminModule } from './admin/admin.module';
     SessionNotesModule,
     ReviewsModule,
     AdminModule,
+    PaymentsModule
 
   ],
 
